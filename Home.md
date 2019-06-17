@@ -1,0 +1,2 @@
+Welcome to the Genealogy-Generator wiki!
+Since there are so many rules for blazon, primogeniture, etc. in the world, I've decided to outline here what rules I've applied to my generator. They are based largely on the culture of England and Scotland, but a lot of artistic freedom has been taken, since this colony/kingdom/village/whatever that we are simulating isn't supposed to perfectly represent a specific culture.
